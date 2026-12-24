@@ -1,0 +1,632 @@
+[
+  {
+    "id": "marketing-countdown-that-never-ends",
+    "pack": "marketing",
+    "title": "The Countdown That Never Ends",
+    "scenario": "A shoe store page shows a red banner: 'Sale ends in 04:59:12.' You come back the next morning and the banner now says 'Sale ends in 04:59:12' again. The price has not changed in weeks.",
+    "question": "What trick is being used on you?",
+    "choices": [
+      "A loyalty reward that quietly renews for returning visitors each day",
+      "A price-match promise that resets whenever a competitor changes price",
+      "Fake scarcity: an invented deadline to rush your decision",
+      "A genuine flash sale with a deadline the store extends for late shoppers"
+    ],
+    "answer": 2,
+    "tactic": "Fake Scarcity",
+    "explanation": "A countdown that resets is not information, it is pressure. It tries to make you decide with panic instead of comparison, because a rushed buyer rarely checks other stores.",
+    "defense": "If a deadline resets, treat it as decoration and shop at your own pace.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "marketing-crossed-out-price",
+    "pack": "marketing",
+    "title": "The Price That Never Existed",
+    "scenario": "A jacket is listed at 79 dollars, crossed out from 200 dollars, with a badge shouting '60 percent off.' A price-history checker shows the jacket has sold for 75 to 82 dollars for the last eight months.",
+    "question": "Why does 79 dollars feel like a bargain?",
+    "choices": [
+      "Anchoring: the invented 200 dollar price makes 79 look small",
+      "The jacket uses rare materials that justify a much higher normal price",
+      "Seasonal demand dropped, so the store cut the price",
+      "The store is clearing old stock at a loss before new season arrivals"
+    ],
+    "answer": 0,
+    "tactic": "Anchoring",
+    "explanation": "Your brain judges prices relative to the first number it sees. A crossed-out price that was never real still sets the anchor, so the normal price feels like a win.",
+    "defense": "Judge a price against other stores, never against the crossed-out number.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "marketing-popcorn-decoy",
+    "pack": "marketing",
+    "title": "The Popcorn Sizes",
+    "scenario": "At a cinema, small popcorn costs 4 dollars, medium costs 6.50, and large costs 7 dollars. Almost everyone buys the large, even people who only wanted a small.",
+    "question": "What is the medium size really for?",
+    "choices": [
+      "It is the size most people genuinely prefer at the cinema",
+      "It uses a cup size the cinema already stocks for combos",
+      "It is a healthier portion promoted to families with children",
+      "It is a decoy: it makes the large look like obvious value"
+    ],
+    "answer": 3,
+    "tactic": "Decoy Effect",
+    "explanation": "The medium is priced to lose. Next to it, the large looks like a smart deal, so you spend 7 dollars instead of the 4 you planned. The decoy changes what you compare, not what you need.",
+    "defense": "Decide what you actually want before you look at the size ladder.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "marketing-guilt-trip-unsubscribe",
+    "pack": "marketing",
+    "title": "No, I Hate Saving Money",
+    "scenario": "You try to leave a newsletter. The big green button says 'Keep my exclusive deals.' The only way out is a small grey link that reads: 'No thanks, I enjoy overpaying.'",
+    "question": "What is this design trying to do?",
+    "choices": [
+      "A confirmation step that checks your identity before unsubscribing you",
+      "Confirmshaming: make leaving feel embarrassing so you stay",
+      "A readability test that checks whether subscribers notice small print",
+      "A better deal offered to subscribers who were about to leave the list"
+    ],
+    "answer": 1,
+    "tactic": "Confirmshaming",
+    "explanation": "The exit option is worded as an insult you must agree with. Many people click the flattering button just to avoid the sting, which is exactly the point.",
+    "defense": "Click the rude link. The shame is scripted, and it expires in one second.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "marketing-people-are-viewing",
+    "pack": "marketing",
+    "title": "17 People Are Viewing This",
+    "scenario": "A booking site warns: '17 people are looking at this room right now' and 'Booked 9 times in the last hour.' You refresh three times; the numbers jump randomly between 4 and 23.",
+    "question": "What should you suspect?",
+    "choices": [
+      "The hotel is genuinely almost full and rooms are selling very fast",
+      "Your connection is unstable, so the page keeps loading stale numbers",
+      "Other guests keep cancelling and rebooking rooms",
+      "Fake social proof: invented crowd activity to pressure you"
+    ],
+    "answer": 3,
+    "tactic": "Fake Social Proof",
+    "explanation": "Real crowd numbers do not jitter randomly on refresh. Invented activity borrows the power of social proof - if everyone wants it, it must be good and about to vanish.",
+    "defense": "Refresh the page. Numbers that jump around are theatre, not data.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "marketing-free-trial-maze",
+    "pack": "marketing",
+    "title": "Free Trial, Paid Maze",
+    "scenario": "Signing up for a 'free' app takes one tap and a card number. Cancelling requires finding a settings page, answering three exit surveys, and declining four discount pop-ups. The cancel button is grey text on a grey background.",
+    "question": "What kind of design is this?",
+    "choices": [
+      "A security measure that protects accounts from theft and misuse",
+      "A dark pattern: joining takes one tap, cancelling takes ten screens",
+      "A loyalty program that rewards members who stay subscribed longer",
+      "Standard practice that consumer law requires for free trials"
+    ],
+    "answer": 1,
+    "tactic": "Dark Patterns",
+    "explanation": "This is sometimes called a roach motel: entry is effortless, exit is exhausting. The friction is not a bug; every extra screen is a chance for you to give up and keep paying.",
+    "defense": "Before any free trial, check how cancellation works and set a reminder for day one.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "marketing-free-gift-hook",
+    "pack": "marketing",
+    "title": "The Free Gift With Strings",
+    "scenario": "A salesperson at a fair gives you a free snack, a free tote bag, and ten minutes of friendly chat. Then comes the pitch for an expensive water filter, and saying no suddenly feels rude.",
+    "question": "Why does refusing feel so hard?",
+    "choices": [
+      "The filter is probably worth the price the salesperson is asking",
+      "You are tired from walking around the fair and want to sit down",
+      "Reciprocity: gifts create a feeling of debt, even when unasked",
+      "The salesperson is simply very charming and easy to talk with"
+    ],
+    "answer": 2,
+    "tactic": "Reciprocity",
+    "explanation": "Humans are wired to repay kindness. A skilled seller gives small free things first so that buying feels like returning a favor rather than spending money.",
+    "defense": "A gift you never asked for creates no debt. 'Thanks, no' is a complete sentence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "social-everyone-bought-one",
+    "pack": "social-pressure",
+    "title": "Everyone Already Has One",
+    "scenario": "A class group chat fills with photos of a new phone. Someone writes: 'Literally everyone upgraded, you are the only one left.' Your current phone works fine, but you feel a pull to buy.",
+    "question": "What is pulling you?",
+    "choices": [
+      "Bandwagon pressure: belonging feels safer than standing out",
+      "Your phone is about to stop working and will need replacing soon",
+      "The new phone has features you genuinely need for school or work",
+      "A limited-time student discount makes buying now the smart move"
+    ],
+    "answer": 0,
+    "tactic": "Social Proof",
+    "explanation": "We use the crowd as a shortcut for what is right. The message is not really about the phone; it is about not being the odd one out, and that fear sells upgrades nobody needs.",
+    "defense": "Ask: would I want this if nobody could see me using it?",
+    "difficulty": "easy"
+  },
+  {
+    "id": "social-white-coat-expert",
+    "pack": "social-pressure",
+    "title": "The Man in the White Coat",
+    "scenario": "An ad for a vitamin drink features a smiling man in a white coat with a stethoscope, standing in what looks like a lab. Small print says he is an actor. The drink has no published studies behind it.",
+    "question": "What is the costume doing?",
+    "choices": [
+      "Showing the drink is made in a clean, carefully inspected factory",
+      "Borrowing authority: the symbols of expertise, not the evidence",
+      "Proving that doctors recommend the drink to their own patients",
+      "Making the advertisement easier to remember than rival brands"
+    ],
+    "answer": 1,
+    "tactic": "Authority",
+    "explanation": "Uniforms and titles trigger automatic trust. The ad rents the look of medical authority so you skip the question that matters: what is the actual evidence?",
+    "defense": "Trust credentials you can verify, not costumes you can rent.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "social-small-yes-first",
+    "pack": "social-pressure",
+    "title": "Just Sign This Petition",
+    "scenario": "A canvasser asks you to sign a petition to 'protect local parks.' You sign. Then: 'Great, supporters usually give 30 dollars a month. Can I put you down?' Refusing now feels like betraying the cause you just endorsed.",
+    "question": "What technique is this?",
+    "choices": [
+      "A standard charity registration process that every supporter completes",
+      "A test of how much you really care about protecting local parks",
+      "Foot in the door: a small yes makes the bigger yes feel consistent",
+      "An honest mistake by a new volunteer who misread the script"
+    ],
+    "answer": 2,
+    "tactic": "Foot in the Door",
+    "explanation": "Once you have publicly agreed to a small step, saying no to the next step feels inconsistent. The first request was never the goal; it was the setup.",
+    "defense": "Judge each request on its own. A past yes does not owe a future yes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "social-trip-fomo",
+    "pack": "social-pressure",
+    "title": "Decide Tonight or Miss Out",
+    "scenario": "A friend organizing a group trip messages: 'Booking tonight, last chance, no extensions!' You check the hotel site: rooms are plentiful and the price is stable. When you hesitate, she adds: 'Everyone else already paid.'",
+    "question": "What two pressures are stacked here?",
+    "choices": [
+      "A real booking deadline plus a group discount that expires tonight",
+      "Poor planning plus bad luck with hotel prices",
+      "Generosity from a friend plus excitement about the trip itself",
+      "Invented urgency plus social proof, to stop you checking"
+    ],
+    "answer": 3,
+    "tactic": "Urgency",
+    "explanation": "Urgency and crowd pressure together are stronger than either alone: the deadline blocks reflection, and 'everyone paid' makes hesitation feel like letting the group down.",
+    "defense": "Real deadlines survive a night of sleep. Ask for the booking link and check it yourself.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "social-public-pledge",
+    "pack": "social-pressure",
+    "title": "The Pledge Wall",
+    "scenario": "A gym offers a discount if you post your fitness goal on their public pledge wall and share it to your social media. Staff say it is 'for motivation.' Two months later, quitting feels like a public failure.",
+    "question": "Why does the gym want your goal public?",
+    "choices": [
+      "Commitment pressure: public promises are harder to walk away from",
+      "To satisfy a rule that fitness goals must be posted in public places",
+      "To help members find workout partners with similar goals and schedules",
+      "To comply with health regulations about advertising weight loss"
+    ],
+    "answer": 0,
+    "tactic": "Commitment and Consistency",
+    "explanation": "We work hard to look consistent with what we said in public. That can motivate, but it also traps people in contracts and goals they would privately abandon.",
+    "defense": "Keep the option to change your mind private until you are sure.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "social-just-like-you",
+    "pack": "social-pressure",
+    "title": "I Am Just Like You",
+    "scenario": "A door-to-door seller notices your football team sticker and suddenly reveals he supports the same team, grew up in your town, and has the same car. Within minutes he feels like an old friend, and his overpriced contract feels trustworthy.",
+    "question": "What is being manufactured here?",
+    "choices": [
+      "A genuine friendship that started by chance at your front door",
+      "Manufactured similarity and liking, designed to lower your guard",
+      "A local business discount for people who live in the same town",
+      "Useful product knowledge from someone who knows the area well"
+    ],
+    "answer": 1,
+    "tactic": "Liking and Similarity",
+    "explanation": "We say yes more easily to people who seem like us. Skilled persuaders mirror your interests, background, and opinions, whether or not any of it is true.",
+    "defense": "Like the person if you want, but evaluate the contract as if a stranger offered it.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "social-tip-screen-audience",
+    "pack": "social-pressure",
+    "title": "The Tip Screen Audience",
+    "scenario": "You buy a bottled water at a counter. The payment screen suggests tips of 20, 25, or 30 percent, with 'No tip' in tiny text. The cashier watches the screen while a queue waits behind you.",
+    "question": "What makes 'No tip' hard to press?",
+    "choices": [
+      "The screen was designed carelessly and nobody tested the layout",
+      "Tipping is legally required when you buy bottled water at a counter",
+      "The queue behind you wants you to move faster",
+      "Default options plus an audience make refusing feel shameful"
+    ],
+    "answer": 3,
+    "tactic": "Dark Patterns",
+    "explanation": "Big friendly buttons for tipping, a hidden exit, and witnesses: the interface is engineered so that the profitable choice is also the socially comfortable one.",
+    "defense": "Decide your tipping rule before you reach the counter, then press it without apology.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "scams-bank-text-link",
+    "pack": "online-scams",
+    "title": "Your Account Will Be Frozen",
+    "scenario": "A text message says: 'BANK ALERT: unusual activity. Verify within 2 hours or your account will be frozen:' followed by a link to a site that looks exactly like your bank. The sender number is unfamiliar.",
+    "question": "What is the safest reading of this message?",
+    "choices": [
+      "Your bank is protecting you and needs you to click the link right away",
+      "It is probably phishing: fear plus a deadline plus a lookalike link",
+      "A marketing message from your bank about a new account feature",
+      "Someone else received your alert by mistake and forwarded it to you"
+    ],
+    "answer": 1,
+    "tactic": "Phishing",
+    "explanation": "Phishing copies the look of trusted brands and adds panic so you click before you think. The link leads to a fake login page that harvests your password.",
+    "defense": "Never use links in alerts. Open your banking app or type the address yourself.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "scams-boss-gift-cards",
+    "pack": "online-scams",
+    "title": "The Boss Needs Gift Cards",
+    "scenario": "An email from your manager's name asks you to buy gift cards for a client surprise, keep it secret, and send photos of the codes. The address is one letter different from her real one, and she is supposedly in a meeting.",
+    "question": "Which signals give this away?",
+    "choices": [
+      "Gift cards are an unusual choice for a client surprise gift",
+      "Managers never send email requests to people on their team",
+      "Secrecy, urgency, an untraceable payment, and a lookalike address",
+      "The message is too polite to have come from your manager"
+    ],
+    "answer": 2,
+    "tactic": "Impersonation",
+    "explanation": "This is a classic impersonation scam. Authority makes you obey, secrecy stops you checking, and gift card codes are cash that cannot be recovered.",
+    "defense": "Verify unusual money requests through a second channel, like a call or a walk to their desk.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "scams-double-your-money",
+    "pack": "online-scams",
+    "title": "Send One, Get Two Back",
+    "scenario": "A livestream appears to show a famous tech founder promising: 'Send any amount of crypto to this address and I will double it for my fans.' The comments are full of people saying it worked.",
+    "question": "What is really happening?",
+    "choices": [
+      "A generous giveaway for loyal fans who follow the founder online",
+      "A new feature of the crypto network that doubles small deposits",
+      "A public test of a new payment system",
+      "An impersonation scam with fake comments as social proof"
+    ],
+    "answer": 3,
+    "tactic": "Impersonation",
+    "explanation": "The video is stolen or faked, the comments are bots, and the doubling never happens. Greed plus celebrity authority plus fake crowd approval is a reliable trap.",
+    "defense": "Nobody doubles money for strangers. If it sounds like free money, you are the product.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "scams-investment-mentor",
+    "pack": "online-scams",
+    "title": "The Friendly Investment Mentor",
+    "scenario": "Someone you met in a hobby group chats with you daily for weeks. Eventually they share screenshots of trading profits and guide you to a polished investment site. Your first small deposit 'grows' fast, so you add more. Withdrawals then require extra fees.",
+    "question": "What pattern is this?",
+    "choices": [
+      "A long con: trust built slowly, then harvested in one big loss",
+      "A legitimate mentor whose platform has strict withdrawal rules",
+      "A bank error that froze your funds until extra fees are paid",
+      "Normal investment risk that every trader faces in volatile markets"
+    ],
+    "answer": 0,
+    "tactic": "Trust Building (Long Con)",
+    "explanation": "The friendship is the bait. Fake profits on a fake site encourage bigger deposits, and the money is gone long before the withdrawal fees appear.",
+    "defense": "Never invest through a site someone online introduced you to, however kind they seem.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "scams-virus-pop-up",
+    "pack": "online-scams",
+    "title": "Warning: 5 Viruses Found",
+    "scenario": "A full-screen pop-up screams that your computer is infected and your files will be deleted. It shows a phone number for 'official support' and warns you not to close the window.",
+    "question": "What should you do?",
+    "choices": [
+      "Call the number immediately before your files are deleted forever",
+      "Close the tab; real system warnings do not ask you to call strangers",
+      "Pay for the antivirus program the warning recommends to you",
+      "Restart the computer and hope the infection clears by itself"
+    ],
+    "answer": 1,
+    "tactic": "Fear Appeal",
+    "explanation": "The pop-up is just a web page dressed as an emergency. Fear makes people call, and the 'support agent' then charges for fake fixes or installs real malware.",
+    "defense": "Close the tab. Your operating system will never demand a phone call.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "scams-perfect-reviews",
+    "pack": "online-scams",
+    "title": "Five Stars, Zero Details",
+    "scenario": "A product has 4,000 reviews averaging 4.9 stars. Most say things like 'Great product, fast shipping, highly recommend!' with no specifics, posted in bursts on the same days. The few detailed reviews are negative.",
+    "question": "What are you looking at?",
+    "choices": [
+      "A beloved product with happy customers who rarely write details",
+      "A new product that launched recently and sold out very quickly",
+      "Review manipulation: bought or botted praise burying real feedback",
+      "A translation problem that made detailed reviews look generic"
+    ],
+    "answer": 2,
+    "tactic": "Fake Social Proof",
+    "explanation": "Vague praise in sudden bursts is a fingerprint of fake reviews. Sellers buy them because star ratings are social proof that most shoppers never question.",
+    "defense": "Read the detailed negative reviews and look for specifics, not star averages.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "scams-share-the-code",
+    "pack": "online-scams",
+    "title": "Just Read Me the Code",
+    "scenario": "A caller claiming to be from your bank says fraud is happening right now. To 'stop it,' he asks you to read out the one-time code that just arrived by text. The text itself says: 'Never share this code.'",
+    "question": "What is the code really for?",
+    "choices": [
+      "Confirming your identity to the bank so it can protect you",
+      "Cancelling the fraudulent transaction in time",
+      "Unlocking a security upgrade the bank added to your account",
+      "Letting the caller log in or approve a payment as you"
+    ],
+    "answer": 3,
+    "tactic": "Phishing",
+    "explanation": "The caller triggered the code by trying to access your account. Reading it aloud hands him the key, while the story about stopping fraud provides the urgency.",
+    "defense": "One-time codes are passwords. No real bank will ever ask you to read one out.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "workplace-team-players-stay",
+    "pack": "workplace",
+    "title": "Team Players Stay Late",
+    "scenario": "Your manager never orders overtime. Instead, at 6 p.m. she sighs: 'Real team players are staying to finish this. But of course, you can go if you need to.' Everyone stays, unpaid, for the third week running.",
+    "question": "How is the overtime being extracted?",
+    "choices": [
+      "Guilt and identity pressure instead of a direct, accountable request",
+      "A fair rotation that everyone on the team agreed to in advance",
+      "A legal requirement that applies during busy weeks at work",
+      "Genuine enthusiasm for the project from the whole team"
+    ],
+    "answer": 0,
+    "tactic": "Guilt Tripping",
+    "explanation": "A direct order could be refused or negotiated. Framing it as a test of loyalty makes leaving feel like a character flaw, so people police themselves.",
+    "defense": "Ask for requests in plain terms: what is needed, by when, and how it is compensated.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "workplace-moving-goalposts",
+    "pack": "workplace",
+    "title": "The Moving Goalposts",
+    "scenario": "You agree with your lead: finish the report by Friday and the project is done. You finish Thursday. She replies: 'Great, now add the appendix, the charts, and present it Monday. That was always part of it.' It was not.",
+    "question": "What pattern should you name?",
+    "choices": [
+      "Healthy ambition for quality that raises the bar for everyone",
+      "Moving goalposts: the finish line shifts whenever you reach it",
+      "A simple misunderstanding about the original scope of work",
+      "Standard project management that adds detail as work progresses"
+    ],
+    "answer": 1,
+    "tactic": "Moving Goalposts",
+    "explanation": "When done is never done, you can never succeed or rest, and the other side never has to acknowledge your work. Written agreements exist precisely to stop this.",
+    "defense": "Get scope and 'done' in writing before you start, and quote it back when it shifts.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "workplace-credit-grab",
+    "pack": "workplace",
+    "title": "Our Idea (That Was Yours)",
+    "scenario": "In a meeting, a colleague presents your analysis as 'something we have been working on,' then answers questions about it while you sit silent. Afterwards he says: 'Do not be petty, we are a team.'",
+    "question": "What is the 'we are a team' line doing?",
+    "choices": [
+      "Encouraging collaboration between colleagues who share the work",
+      "Apologizing for a mix-up about who presented the analysis",
+      "Using team framing to make defending your credit feel selfish",
+      "Sharing credit fairly with everyone who helped on the project"
+    ],
+    "answer": 2,
+    "tactic": "Framing",
+    "explanation": "The frame turns a credit grab into a loyalty test. If you object, you look petty; if you stay silent, the pattern repeats. Framing controls which reactions seem acceptable.",
+    "defense": "Share work in writing with your name on it, and calmly correct the record in the room.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "workplace-everything-urgent",
+    "pack": "workplace",
+    "title": "Everything Is Urgent",
+    "scenario": "Your boss marks every message urgent, calls tasks 'critical' daily, and expects instant replies at midnight. When a real emergency arrives, nobody can tell it apart from the noise, and the team is permanently exhausted.",
+    "question": "What is chronic false urgency doing?",
+    "choices": [
+      "Keeping standards high by treating every task as important",
+      "Testing who is most committed to the team and its deadlines",
+      "Speeding up important work so nothing ever falls behind schedule",
+      "Manufactured urgency: panic leaves no room to question priorities"
+    ],
+    "answer": 3,
+    "tactic": "Urgency",
+    "explanation": "If everything is urgent, nothing can be prioritized or refused. Permanent emergency is a control tool, whether or not the boss consciously intends it that way.",
+    "defense": "Ask: 'Which of these should I drop to do this first?' Force a real priority.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "workplace-sunk-cost-project",
+    "pack": "workplace",
+    "title": "We Have Spent Too Much to Stop",
+    "scenario": "A software project has burned a year and a large budget. Tests show customers do not want it. Leadership insists: 'After all we have invested, quitting now wastes everything.' They approve another six months.",
+    "question": "Which fallacy is driving the decision?",
+    "choices": [
+      "Sunk cost: past spending is treated as a reason to spend more",
+      "Careful long-term planning based on the money already invested",
+      "Loyalty to the development team that built the first version",
+      "A calculated risk supported by new data about customer demand"
+    ],
+    "answer": 0,
+    "tactic": "Sunk Cost",
+    "explanation": "Money already spent is gone either way. The only honest question is whether the next six months are worth it on their own, and the evidence says no.",
+    "defense": "Ask: 'If we had spent nothing so far, would we start this today?'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "workplace-leadership-wants",
+    "pack": "workplace",
+    "title": "Leadership Wants It This Way",
+    "scenario": "You question a wasteful process. Your supervisor shrugs: 'Leadership wants it this way, my hands are tied.' Nobody can name who decided it, when, or why, and the process survives every review.",
+    "question": "What makes this so hard to challenge?",
+    "choices": [
+      "The process is secretly efficient and saves money every quarter",
+      "Vague authority: an unnamed power nobody can question or verify",
+      "A legal requirement that nobody in the office mentions openly",
+      "Respect for senior staff who designed the process years ago"
+    ],
+    "answer": 1,
+    "tactic": "Authority",
+    "explanation": "Appealing to an invisible authority ends discussion without providing evidence. Because no one owns the decision, no one can be asked to defend or change it.",
+    "defense": "Ask who decided, when, and where it is written. Vague authority hates specifics.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "workplace-triangulation",
+    "pack": "workplace",
+    "title": "People Are Saying...",
+    "scenario": "A manager tells you privately: 'Several people on the team think your work has slipped. I cannot say who.' Your reviews are strong and no one has raised anything directly. You start working weekends to fix a problem you cannot see.",
+    "question": "What is the unnamed crowd doing here?",
+    "choices": [
+      "Protecting colleagues who fear conflict with a senior teammate",
+      "Delivering honest anonymous feedback through the proper channel",
+      "Creating unverifiable social pressure you cannot answer or check",
+      "Following HR policy for handling concerns about performance"
+    ],
+    "answer": 2,
+    "tactic": "Social Proof",
+    "explanation": "Anonymous consensus is powerful because it feels like many voices, yet it may be one person's opinion, or invented. You cannot respond to critics who may not exist.",
+    "defense": "Ask for specific examples and direct feedback. 'People say' is not evidence.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "relationships-never-said-that",
+    "pack": "relationships",
+    "title": "I Never Said That",
+    "scenario": "Your partner repeatedly denies things you clearly remember: a promise made, a comment in front of friends, plans you both discussed. Each time you are told you are 'too sensitive' and 'remembering it wrong.' Lately you check your own messages to be sure of basic facts.",
+    "question": "What pattern is worth taking seriously?",
+    "choices": [
+      "Ordinary forgetfulness on both sides of a busy relationship",
+      "A difference in communication styles that couples often have",
+      "Gaslighting awareness: denial that makes you doubt your memory",
+      "A sign you should argue more forcefully about every detail"
+    ],
+    "answer": 2,
+    "tactic": "Gaslighting (Awareness)",
+    "explanation": "One disagreement about memory is normal. A repeated pattern of denial plus 'you are too sensitive' can erode trust in your own perception, which is why it is a recognized warning sign.",
+    "defense": "Keep your own notes, talk to trusted people, and take repeated reality-denial seriously.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "relationships-love-bombing",
+    "pack": "relationships",
+    "title": "Too Much, Too Fast",
+    "scenario": "Two weeks after meeting, a new partner texts constantly, showers you with gifts, says you are soulmates, and wants to move in. When you ask to slow down, they cry and say you are 'afraid of real love.'",
+    "question": "Why can overwhelming affection be a warning sign?",
+    "choices": [
+      "It is always a sign of deep compatibility between two people",
+      "Love bombing: fast dependency, then control of the pace",
+      "Generous gifts prove someone is kind",
+      "It only happens in movies, so it is not worth worrying about"
+    ],
+    "answer": 1,
+    "tactic": "Love Bombing",
+    "explanation": "Intensity is not intimacy. Flooding someone with affection early can bypass their judgment and make later boundaries feel like betrayal. Healthy pace respects a request to slow down.",
+    "defense": "Watch how someone reacts to 'slower, please.' Respect is the real signal.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "relationships-silent-treatment",
+    "pack": "relationships",
+    "title": "The Silent Punishment",
+    "scenario": "Whenever you disagree with a close friend, they stop replying for days. No explanation. When they finally return, you find yourself apologizing for everything, just to end the silence, even when you did nothing wrong.",
+    "question": "How does the silence work as pressure?",
+    "choices": [
+      "It gives both people healthy space to cool down after arguments",
+      "It proves the friend is simply busy with work and family life",
+      "It is a fair way to win arguments without raising your voice",
+      "Withholding contact punishes disagreement until you give in"
+    ],
+    "answer": 3,
+    "tactic": "Silent Treatment",
+    "explanation": "Needing space is healthy when it is communicated. Unexplained silence that only ends when you apologize trains you to avoid honest disagreement.",
+    "defense": "Name it calmly: 'I respect space, but silence as punishment is not okay with me.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "relationships-if-you-loved-me",
+    "pack": "relationships",
+    "title": "If You Loved Me, You Would",
+    "scenario": "You say you are not comfortable sharing your phone password. Your partner replies: 'If you really loved me, you would have nothing to hide. Couples who trust each other share everything.'",
+    "question": "What is this argument doing?",
+    "choices": [
+      "Turning a normal boundary into proof that you do not love them",
+      "A reasonable security question that couples should discuss openly",
+      "Building trust through complete transparency about everything",
+      "Testing whether you remember the password you set last year"
+    ],
+    "answer": 0,
+    "tactic": "Guilt Tripping",
+    "explanation": "The frame makes privacy equal guilt, so defending a normal boundary feels like confessing. Love is used as leverage to override consent.",
+    "defense": "A boundary is not a betrayal. Trust is shown by respecting 'no,' not by surrendering passwords.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "relationships-isolation-as-care",
+    "pack": "relationships",
+    "title": "Your Friends Are a Bad Influence",
+    "scenario": "A partner gradually criticizes each of your friends: one is 'jealous,' another 'does not respect us,' a third 'always causes drama.' Seeing them requires a long justification. Months later, your partner is nearly the only person you talk to.",
+    "question": "What should you notice about this pattern?",
+    "choices": [
+      "Your partner has excellent judgment about people and their motives",
+      "Isolation framed as protection removes your reality checks",
+      "Adult friendships naturally fade as couples spend more time together",
+      "It proves the relationship comes first"
+    ],
+    "answer": 1,
+    "tactic": "Isolation",
+    "explanation": "Controlling relationships often shrink your world slowly, one 'concern' at a time. Without friends and family around, there is nobody to confirm your reality or help you leave.",
+    "defense": "Protect your outside relationships, especially when someone keeps finding reasons you should not.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "relationships-hot-and-cold",
+    "pack": "relationships",
+    "title": "Hot, Cold, Hot Again",
+    "scenario": "Some weeks your partner is affectionate and attentive. Then, without warning, they turn cold and distant for days. Just as you consider leaving, the warmth returns in a rush. You find yourself working constantly to get back the 'good version.'",
+    "question": "Why is this cycle so hard to walk away from?",
+    "choices": [
+      "It shows the relationship is passionate and full of strong feelings",
+      "Everyone has mood swings in relationships",
+      "Unpredictable warmth creates attachment, like a slot machine",
+      "The cold phases are your fault for expecting too much affection"
+    ],
+    "answer": 2,
+    "tactic": "Intermittent Reinforcement",
+    "explanation": "Rewards that arrive unpredictably are the hardest to give up. The occasional wonderful week keeps hope alive through long stretches of misery.",
+    "defense": "Judge the pattern over months, not the best week. Consistency is what love feels like.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "relationships-blame-flip",
+    "pack": "relationships",
+    "title": "You Made Me Do It",
+    "scenario": "You calmly raise that your partner shouted at you during dinner. Within minutes the conversation flips: you are 'attacking' them, they are the real victim, and you end up comforting them and apologizing for bringing it up. The shouting is never discussed.",
+    "question": "What just happened to your concern?",
+    "choices": [
+      "It was resolved through empathy and a calm, honest conversation",
+      "Blame shifting: your issue disappears and you end up apologizing",
+      "A normal disagreement where neither person wins or loses ground",
+      "Proof you raised it at the wrong time and in the wrong tone"
+    ],
+    "answer": 1,
+    "tactic": "Blame Shifting",
+    "explanation": "When every confrontation ends with you apologizing, the original behavior never has to change. The flip is the point: accountability is replaced by your guilt.",
+    "defense": "Keep returning to the original issue: 'We can discuss your feelings after we finish mine.'",
+    "difficulty": "medium"
+  }
+]
