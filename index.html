@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spot the Trick - a free game that trains you to spot manipulation</title>
+  <meta name="description" content="Spot the Trick is a free browser game that trains you to spot manipulation tactics and dark patterns before they work on you. No install, no tracking, 3 minutes a run.">
+  <meta property="og:title" content="Spot the Trick">
+  <meta property="og:description" content="A free browser game that trains you to spot manipulation tactics and dark patterns before they work on you.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://1toppot.github.io/spot-the-trick/assets/social-preview.svg">
+  <meta property="og:url" content="https://1toppot.github.io/spot-the-trick/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to game</a>
+  <header class="site-header">
+    <p class="brand"><span class="brand-mark" aria-hidden="true"></span> Spot the Trick</p>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Play</a>
+      <a href="field-guide.html">Field Guide</a>
+      <a href="data/scenarios.json">Open Dataset</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="screen-home" aria-labelledby="home-heading">
+      <h1 id="home-heading" tabindex="-1">Can you spot the trick before it works on you?</h1>
+      <p class="lede">Short, real-life scenarios. One hidden tactic in each.
+        Pick what is really going on, learn the defense, and build a sharper eye.
+        No install, no tracking, about 3 minutes a run.</p>
+
+      <div class="daily-card">
+        <div>
+          <h2>Daily Case</h2>
+          <p id="daily-status">One case, same for everyone, new every day (UTC).</p>
+        </div>
+        <button id="btn-daily" class="btn btn-accent" type="button">Play today's case</button>
+      </div>
+
+      <h2 class="section-title">Choose a run</h2>
+      <p class="hint">Mixed runs are 10 cases; pack runs play every case in the pack. Cases and answers are shuffled every time.</p>
+      <div id="pack-grid" class="pack-grid" role="group" aria-label="Choose a pack"></div>
+
+      <p id="best-score" class="best-score" hidden></p>
+
+      <div class="ethics-note">
+        <h2>Spot it. Do not use it.</h2>
+        <p>This game teaches recognition and defense only. Every scenario is
+          fictional and original. If a relationship scenario feels familiar in
+          your own life, please talk to someone you trust or a local support
+          service. Learning the names of these patterns is a first step, not a diagnosis.</p>
+      </div>
+    </section>
+
+    <section id="screen-game" aria-labelledby="case-title" hidden>
+      <div class="hud">
+        <p id="hud-pack" class="hud-pack"></p>
+        <p class="hud-stats">
+          <span>Score <strong id="hud-score">0</strong></span>
+          <span>Streak <strong id="hud-streak">0</strong></span>
+          <span id="hud-count"></span>
+        </p>
+      </div>
+      <div class="progress" role="progressbar" id="progress-bar"
+           aria-label="Run progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <article class="case-card">
+        <p class="case-meta"><span id="case-pack"></span> <span id="case-difficulty" class="badge"></span></p>
+        <h2 id="case-title" tabindex="-1"></h2>
+        <p id="case-scenario" class="scenario"></p>
+        <p id="case-question" class="question"></p>
+        <div id="choices" class="choices" role="group" aria-label="Answer choices"></div>
+        <p class="keys-hint">Keyboard: press 1-4 or A-D to answer, Enter for next.</p>
+      </article>
+
+      <div id="feedback" class="feedback" hidden>
+        <p id="feedback-verdict" class="verdict"></p>
+        <p class="tactic-line">Tactic: <strong id="feedback-tactic"></strong></p>
+        <p id="feedback-explanation"></p>
+        <p class="defense-line"><strong>Defense rule:</strong> <span id="feedback-defense"></span></p>
+        <button id="btn-next" class="btn btn-primary" type="button">Next case</button>
+      </div>
+      <p id="live-region" class="visually-hidden" aria-live="polite"></p>
+    </section>
+
+    <section id="screen-results" aria-labelledby="results-heading" hidden>
+      <h2 id="results-heading" tabindex="-1">Run complete</h2>
+      <div class="progress" role="progressbar" aria-label="Run progress"
+           aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
+        <div class="progress-fill" style="width: 100%"></div>
+      </div>
+      <p class="rank" id="result-rank"></p>
+      <p id="result-note" class="hint"></p>
+      <dl class="result-stats">
+        <div><dt>Score</dt><dd id="result-score"></dd></div>
+        <div><dt>Correct</dt><dd id="result-correct"></dd></div>
+        <div><dt>Best streak</dt><dd id="result-streak"></dd></div>
+        <div><dt>Best Mixed Run score</dt><dd id="result-best"></dd></div>
+      </dl>
+      <div class="result-actions">
+        <button id="btn-share" class="btn btn-accent" type="button">Copy share text</button>
+        <button id="btn-again" class="btn btn-primary" type="button">Play another run</button>
+        <a class="btn btn-ghost" href="field-guide.html">Read the Field Guide</a>
+      </div>
+      <p id="share-status" class="hint" aria-live="polite"></p>
+      <h3>Tactics in this run</h3>
+      <ul id="result-tactics" class="tactic-recap"></ul>
+    </section>
+
+    <section id="screen-error" hidden aria-labelledby="error-heading">
+      <h2 id="error-heading">The cases could not load</h2>
+      <p id="error-message">Something went wrong while loading the scenario data.</p>
+      <p>If you opened this file directly from your disk, browsers block the
+        data files. Serve the folder instead, for example with
+        <code>python3 -m http.server 8000</code>, then open
+        <code>http://localhost:8000</code>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Spot the Trick is free and open source (MIT). Defensive education only:
+      spot manipulation, do not use it. <a href="field-guide.html">Field Guide</a> |
+      <a href="data/scenarios.json">Scenario dataset (JSON)</a></p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
