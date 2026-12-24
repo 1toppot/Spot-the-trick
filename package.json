@@ -1,0 +1,33 @@
+{
+  "name": "spot-the-trick",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A free browser game that trains you to spot manipulation tactics and dark patterns before they work on you. No install, no tracking, 3 minutes a run.",
+  "type": "module",
+  "license": "MIT",
+  "author": "1toppot",
+  "homepage": "https://1toppot.github.io/spot-the-trick/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1toppot/spot-the-trick.git"
+  },
+  "keywords": [
+    "game",
+    "browser-game",
+    "psychology",
+    "cognitive-bias",
+    "dark-patterns",
+    "critical-thinking",
+    "education",
+    "quiz",
+    "dataset"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "test": "node --test",
+    "validate": "node scripts/validate-dataset.mjs"
+  }
+}
