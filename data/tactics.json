@@ -1,0 +1,301 @@
+[
+  {
+    "defense": "Sleep on it. A real opportunity usually survives a night; a fake deadline is designed not to.",
+    "example": "A sale banner counting down from five hours, every single day.",
+    "howItWorks": "Real scarcity is information. Fake scarcity is theatre: resetting countdowns, invented stock warnings, and deadlines that quietly extend. Both trigger the same fear of missing out, which short-circuits comparison shopping and calm thinking.",
+    "name": "Scarcity (and Fake Scarcity)",
+    "oneLiner": "Things feel more valuable when they seem rare or about to disappear.",
+    "signs": [
+      "A countdown timer that resets when you revisit",
+      "Only 2 left warnings that never change",
+      "A deadline with no reason behind it"
+    ],
+    "slug": "scarcity"
+  },
+  {
+    "defense": "Treat manufactured hurry as a warning sign by itself. Slow down on purpose.",
+    "example": "A text claiming your bank account will be frozen unless you click immediately.",
+    "howItWorks": "Urgency is the scammer's and the pushy seller's favorite tool because reflection is their enemy. Panic narrows attention to the threat and away from red flags like lookalike addresses or unverifiable claims.",
+    "name": "Urgency",
+    "oneLiner": "Pressure to act now, so you cannot think, check, or ask anyone.",
+    "signs": [
+      "Act within 2 hours or else",
+      "Anger or disappointment when you ask for time",
+      "No written details, only a verbal rush"
+    ],
+    "slug": "urgency"
+  },
+  {
+    "defense": "Look for specific, checkable detail. Real crowds leave real traces.",
+    "example": "4,000 five-star reviews that all say 'great product, fast shipping.'",
+    "howItWorks": "Following others is often sensible, which is why fake reviews, bot comments, invented viewer counts, and 'everyone already paid' messages work. The crowd becomes evidence, even when the crowd is fictional.",
+    "name": "Social Proof",
+    "oneLiner": "We copy the crowd, so a crowd can be faked to move us.",
+    "signs": [
+      "Reviews that are vague, glowing, and posted in bursts",
+      "Viewer or buyer counts that jump randomly on refresh",
+      "Everyone is doing it, but nobody can be named"
+    ],
+    "slug": "social-proof"
+  },
+  {
+    "defense": "Verify through a second channel, and ask who exactly decided what.",
+    "example": "An actor in a lab coat endorsing a drink with no studies behind it.",
+    "howItWorks": "We are trained to defer to experts, doctors, bosses, and officials. Manipulators rent the symbols: a white coat in an ad, a lookalike email from the boss, or a vague 'leadership wants it' that nobody can verify.",
+    "name": "Authority",
+    "oneLiner": "Uniforms, titles, and confident tones borrow trust they may not deserve.",
+    "signs": [
+      "Expertise shown through costume rather than credentials",
+      "Requests that forbid checking with the supposed authority",
+      "Unnamed decision-makers who cannot be questioned"
+    ],
+    "slug": "authority"
+  },
+  {
+    "defense": "Compare against the market, not against the anchor you were handed.",
+    "example": "A jacket '60 percent off' a price it never actually had.",
+    "howItWorks": "A crossed-out price of 200 makes 79 feel like a steal, even if the item never sold for 200. Anchors work in negotiations, salaries, and donations too: whoever names the first number frames the range.",
+    "name": "Anchoring",
+    "oneLiner": "The first number you see bends every judgment after it.",
+    "signs": [
+      "A dramatic crossed-out price with no price history",
+      "A first offer far from market value",
+      "Discount percentages instead of actual value comparisons"
+    ],
+    "slug": "anchoring"
+  },
+  {
+    "defense": "Decide what you need before you see the menu, then buy that.",
+    "example": "Small 4 dollars, medium 6.50, large 7: everyone takes the large.",
+    "howItWorks": "Add a medium popcorn priced just below the large, and the large suddenly looks like obvious value. The decoy is not meant to be bought; it exists to change what you compare your choice against.",
+    "name": "Decoy Effect",
+    "oneLiner": "A deliberately bad option makes the expensive option look smart.",
+    "signs": [
+      "A middle option that is nearly the price of the top one",
+      "Subscription tiers where one plan makes no sense alone",
+      "You upgrade mainly because the alternative looks foolish"
+    ],
+    "slug": "decoy-effect"
+  },
+  {
+    "defense": "An unasked gift creates no obligation. Thank them and decide freely.",
+    "example": "Free snacks and a tote bag, then an expensive water filter pitch.",
+    "howItWorks": "Returning favors keeps societies running, so we feel rude refusing someone who gave us something. Sellers exploit this with free samples, small gifts, and favors that arrive just before a pitch.",
+    "name": "Reciprocity",
+    "oneLiner": "A gift creates a feeling of debt, even when you never asked for it.",
+    "signs": [
+      "Unsolicited gifts followed by a sales pitch",
+      "Generosity that gets mentioned when you hesitate",
+      "A free trial that needs your card first"
+    ],
+    "slug": "reciprocity"
+  },
+  {
+    "defense": "Judge every request on its own merits, fresh, as if the last one never happened.",
+    "example": "Sign to protect parks, then immediately be asked for 30 dollars a month.",
+    "howItWorks": "Once you have signed the petition, worn the badge, or answered the survey, refusing the donation or purchase feels like contradicting yourself. Each step is small; the destination is not.",
+    "name": "Foot in the Door",
+    "oneLiner": "A small yes makes the next, bigger yes feel consistent.",
+    "signs": [
+      "A trivial first request from someone who clearly wants more",
+      "Your earlier agreement quoted back at you",
+      "Escalating requests in a single conversation"
+    ],
+    "slug": "foot-in-the-door"
+  },
+  {
+    "defense": "Click the rude link and answer the plain request underneath the guilt.",
+    "example": "An unsubscribe page where leaving means agreeing you enjoy overpaying.",
+    "howItWorks": "No thanks, I hate saving money. If you loved me, you would. Real team players stay late. All three make the refusal about your character instead of the offer, so you comply to protect your identity.",
+    "name": "Confirmshaming and Guilt Tripping",
+    "oneLiner": "Refusal is worded as an insult, so complying feels like self-respect.",
+    "signs": [
+      "Decline buttons that mock you",
+      "Love or loyalty used as leverage for a specific demand",
+      "Requests framed as tests of who you are"
+    ],
+    "slug": "confirmshaming"
+  },
+  {
+    "defense": "Before subscribing, find the cancel path. If it is hidden, that is your answer.",
+    "example": "A free trial that is effortless to start and a maze to end.",
+    "howItWorks": "Hidden fees at checkout, pre-ticked boxes, grey-on-grey cancel buttons, tip screens with an audience. The design is the persuasion: the profitable path is smooth and bright, the exit is dim and exhausting.",
+    "name": "Dark Patterns",
+    "oneLiner": "Interface design that steers you into choices you would not make with a clear view.",
+    "signs": [
+      "Signing up takes one tap, cancelling takes ten screens",
+      "Prices that grow at the final checkout step",
+      "Default options that cost you money"
+    ],
+    "slug": "dark-patterns"
+  },
+  {
+    "defense": "Never use the links or numbers in the message. Contact the real organization your own way.",
+    "example": "A text about a frozen account linking to a perfect copy of your bank.",
+    "howItWorks": "Attackers impersonate banks, bosses, celebrities, and support teams. Lookalike addresses, stolen videos, and urgent stories push you to click, pay, or read out a one-time code before you verify anything.",
+    "name": "Phishing and Impersonation",
+    "oneLiner": "A trusted name, a copied logo, and a panic story, aimed at your credentials.",
+    "signs": [
+      "Sender addresses that are one letter off",
+      "Secrecy plus urgency plus unusual payment methods",
+      "Anyone asking you to share a one-time code"
+    ],
+    "slug": "phishing-impersonation"
+  },
+  {
+    "defense": "Verify the threat through a source that is not selling the cure.",
+    "example": "A full-screen pop-up claiming five viruses and demanding a call.",
+    "howItWorks": "Fear narrows thinking to the threat. Fake virus warnings, doom-laden health claims, and catastrophe headlines all make the offered solution feel urgent and obviously necessary, whether or not the danger is real.",
+    "name": "Fear Appeal",
+    "oneLiner": "Scare first, sell the rescue second.",
+    "signs": [
+      "Alarming warnings from unexpected sources",
+      "The solution is always a payment or a phone call",
+      "No time allowed to verify the danger"
+    ],
+    "slug": "fear-appeal"
+  },
+  {
+    "defense": "Ask: knowing what I know now, would I start this today?",
+    "example": "Funding a failing project for another six months because a year is already spent.",
+    "howItWorks": "Money, time, and effort already spent are gone either way, but abandoning a project, subscription, or relationship makes the loss feel official. Manipulators remind you of your investment precisely when you consider quitting.",
+    "name": "Sunk Cost",
+    "oneLiner": "We keep paying for mistakes because stopping feels like wasting what we spent.",
+    "signs": [
+      "After all we have invested, we cannot stop now",
+      "Continuing mainly to justify past spending",
+      "Your past effort quoted when you try to leave"
+    ],
+    "slug": "sunk-cost"
+  },
+  {
+    "defense": "Restate the choice in your own neutral words before deciding.",
+    "example": "Defending your credit at work reframed as not being a team player.",
+    "howItWorks": "The same fact can be 90 percent fat-free or 10 percent fat, a team player or an unpaid volunteer, privacy or having something to hide. Frames smuggle in conclusions before the discussion even starts.",
+    "name": "Framing",
+    "oneLiner": "Whoever frames the choice controls which answers seem reasonable.",
+    "signs": [
+      "Loaded labels for ordinary choices",
+      "Only two options presented, both favoring the framer",
+      "Objecting makes you sound like the bad guy in their story"
+    ],
+    "slug": "framing"
+  },
+  {
+    "defense": "Keep your own notes, stay connected to trusted people, and seek support if the pattern continues.",
+    "example": "Promises denied so often that you start doubting your own memory.",
+    "howItWorks": "In controlling relationships, a partner may deny promises, conversations, and events you clearly remember, while calling you too sensitive or confused. Over time, checking your own messages to confirm basic facts becomes normal. This is a pattern to recognize and take seriously, not a label for every disagreement.",
+    "name": "Gaslighting (Awareness)",
+    "oneLiner": "Repeated denial of reality until you doubt your own memory and judgment.",
+    "signs": [
+      "Frequent denial of things you clearly remember",
+      "Being told you are too sensitive whenever you raise a concern",
+      "Feeling the need to record or screenshot ordinary conversations"
+    ],
+    "slug": "gaslighting-awareness"
+  },
+  {
+    "defense": "Healthy love respects pace and protects your other relationships.",
+    "example": "Two weeks in: constant texts, big gifts, and pressure to move in.",
+    "howItWorks": "Intense flattery, gifts, and constant contact at the start can create fast dependency. Later, criticism of your friends and family, framed as protection, removes the people who might confirm your reality or help you leave.",
+    "name": "Love Bombing and Isolation",
+    "oneLiner": "Overwhelming affection early, then a slowly shrinking world.",
+    "signs": [
+      "Soulmate talk and moving-in plans within weeks",
+      "Anger or tears when you ask to slow down",
+      "Every friend and relative found to be a bad influence"
+    ],
+    "slug": "love-bombing-isolation"
+  },
+  {
+    "defense": "Judge the pattern over months. Consistency is the signal, not intensity.",
+    "example": "Weeks of distance ended by a rush of affection just as you consider leaving.",
+    "howItWorks": "When affection, approval, or rewards arrive randomly, hope stays alive through long cold stretches, the same principle that makes slot machines gripping. The occasional wonderful week is used to excuse the pattern.",
+    "name": "Intermittent Reinforcement",
+    "oneLiner": "Unpredictable warmth is the hardest pattern to walk away from.",
+    "signs": [
+      "Hot and cold cycles with no clear cause",
+      "Working constantly to bring back the good version of someone",
+      "Judging the relationship by its best week"
+    ],
+    "slug": "intermittent-reinforcement"
+  },
+  {
+    "defense": "Judge each new ask on its own merits. A past yes is not a contract.",
+    "example": "A public pledge wall at a gym, shared to your social media, that makes quitting feel like a public failure.",
+    "howItWorks": "People like to see themselves as consistent. A public pledge, a signed petition, or a stated goal creates pressure to keep going even when the deal changes, because quitting feels like breaking your word.",
+    "name": "Commitment and Consistency",
+    "oneLiner": "Once you say yes to something small, saying no to the bigger ask feels like breaking your word.",
+    "signs": [
+      "A small yes is quoted back at you when you hesitate",
+      "The ask grows step by step, never all at once",
+      "You feel you would be letting someone down by stopping"
+    ],
+    "slug": "commitment-and-consistency"
+  },
+  {
+    "defense": "Enjoy the rapport, but verify the claim as if a stranger made it.",
+    "example": "A seller who grew up on your street, supports your team, and shares your hobbies, all within five minutes.",
+    "howItWorks": "Shared hometowns, hobbies, struggles, or compliments lower our guard. Sellers and scammers mirror your words and background so their request feels like advice from a friend instead of a pitch from a stranger.",
+    "name": "Liking and Similarity",
+    "oneLiner": "We trust people who seem like us, and that trust can be manufactured.",
+    "signs": [
+      "A stranger finds remarkable common ground with you very fast",
+      "Compliments arrive right before a request",
+      "Their story mirrors yours a little too neatly"
+    ],
+    "slug": "liking-and-similarity"
+  },
+  {
+    "defense": "Verify independently before any large transfer, however honest the small wins looked.",
+    "example": "Months of small successful deals, then one large transfer that never comes back.",
+    "howItWorks": "A long con pays out small, real rewards first - a returned wallet, a few profitable trades, months of friendly chat - so that when the big ask arrives, doubting it feels ungrateful. The early honesty is an investment, not proof of character.",
+    "name": "Trust Building (Long Con)",
+    "oneLiner": "Small honest wins early can be bait for one big loss later.",
+    "signs": [
+      "Early wins are always small and always public",
+      "The big opportunity arrives with a deadline",
+      "Questions are treated as betrayal after all they have done for you"
+    ],
+    "slug": "trust-building-long-con"
+  },
+  {
+    "defense": "Get the finish line in writing, and name it out loud when it moves.",
+    "example": "A promotion that needs one more project, then one more quarter, then one more skill.",
+    "howItWorks": "You meet the agreed target, and a new condition appears. Because you have already invested effort, you chase the new target too. The other side never has to say no; they just never have to say done.",
+    "name": "Moving Goalposts",
+    "oneLiner": "The finish line keeps moving, so you keep running.",
+    "signs": [
+      "Criteria change after you meet them",
+      "Success is redefined in every review",
+      "The new requirement was never mentioned before"
+    ],
+    "slug": "moving-goalposts"
+  },
+  {
+    "defense": "Ask once, clearly, what is wrong. Do not trade away a boundary to end the silence.",
+    "example": "Days of ignored messages after you said no to a loan, ending the moment you agree.",
+    "howItWorks": "Everyone needs space after an argument. The silent treatment is different: silence is used as leverage, lasting until you give in, apologize for things you did not do, or drop a reasonable boundary just to end the freeze.",
+    "name": "Silent Treatment",
+    "oneLiner": "Withdrawing all communication to punish you into apologizing first.",
+    "signs": [
+      "Silence ends only when you concede",
+      "You are never told what you did wrong",
+      "You feel anxious and start bargaining against yourself"
+    ],
+    "slug": "silent-treatment"
+  },
+  {
+    "defense": "Write the original issue down and keep returning to it, calmly and specifically.",
+    "example": "You ask about a missed payment and end up apologizing for not trusting them.",
+    "howItWorks": "You raise a concern and somehow end up defending yourself. The original issue disappears, you apologize, and nothing changes. Repeated often enough, you learn that speaking up only costs you, which is exactly the point.",
+    "name": "Blame Shifting",
+    "oneLiner": "Every problem becomes your fault, so you stop raising problems.",
+    "signs": [
+      "Your concern turns into a trial of your tone or timing",
+      "They are always the victim in every story",
+      "You leave conversations apologizing for bringing things up"
+    ],
+    "slug": "blame-shifting"
+  }
+]
