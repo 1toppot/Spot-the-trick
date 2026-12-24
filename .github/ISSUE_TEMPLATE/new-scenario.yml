@@ -1,0 +1,92 @@
+name: Suggest a new scenario
+description: Propose an original case for the game. No code needed.
+title: "[Scenario] "
+labels: ["scenario", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping people get harder to fool. A great scenario is
+        concrete, original, and teaches one clear tactic plus a defense.
+        The full quality bar is in CONTRIBUTING.md.
+  - type: dropdown
+    id: pack
+    attributes:
+      label: Pack
+      options:
+        - Marketing Tricks
+        - Social Pressure
+        - Online Scams
+        - Workplace
+        - Relationships
+        - A new pack (explain below)
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Case title
+      description: Short and memorable, without giving away the tactic.
+      placeholder: The Countdown That Never Ends
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: The scenario
+      description: Two or three concrete sentences showing the trick happening. Original writing only, no real people's private details.
+    validations:
+      required: true
+  - type: textarea
+    id: choices
+    attributes:
+      label: Answer choices
+      description: Three or four options, one per line. Mark the correct one with (correct). Wrong options should be plausible.
+      placeholder: |
+        A plausible wrong answer
+        The correct tactic, described plainly (correct)
+        Another plausible wrong answer
+    validations:
+      required: true
+  - type: input
+    id: tactic
+    attributes:
+      label: Tactic name
+      description: For example Fake Scarcity, Anchoring, Phishing, Guilt Tripping.
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Explanation
+      description: About two sentences. How does the tactic work, and why did it work in this scene?
+    validations:
+      required: true
+  - type: input
+    id: defense
+    attributes:
+      label: Defense rule
+      description: One line the player can actually use in real life.
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - easy
+        - medium
+        - hard
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: This scenario is my own original writing.
+          required: true
+        - label: It teaches recognition and defense, not how to manipulate people.
+          required: true
+        - label: It contains no real person's private details.
+          required: true
