@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field Guide - Spot the Trick</title>
+  <meta name="description" content="A plain-English field guide to manipulation tactics and dark patterns: scarcity, social proof, anchoring, decoy effect, gaslighting awareness, and how to defend against each one.">
+  <meta property="og:title" content="Spot the Trick - Field Guide">
+  <meta property="og:description" content="How manipulation tactics work, how to spot them, and the one-line defense for each.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://1toppot.github.io/spot-the-trick/assets/social-preview.svg">
+  <meta property="og:url" content="https://1toppot.github.io/spot-the-trick/field-guide.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to field guide</a>
+  <header class="site-header">
+    <p class="brand"><span class="brand-mark" aria-hidden="true"></span> Spot the Trick</p>
+    <nav aria-label="Main">
+      <a href="index.html">Play</a>
+      <a href="field-guide.html" aria-current="page">Field Guide</a>
+      <a href="data/scenarios.json">Open Dataset</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1>Field Guide to Manipulation Tactics</h1>
+    <p class="lede">Bookmark this page. Each entry explains how a tactic works,
+      the signs that give it away, and a one-line defense you can actually use.
+      Spot it, do not use it.</p>
+
+    <div class="guide-tools">
+      <label for="guide-search">Search tactics</label>
+      <input id="guide-search" type="search" placeholder="Try: scarcity, guilt, reviews, authority"
+             autocomplete="off">
+      <p id="guide-count" class="hint" aria-live="polite"></p>
+    </div>
+
+    <div id="guide-list" class="guide-list"></div>
+
+    <section id="screen-error" hidden aria-labelledby="error-heading">
+      <h2 id="error-heading">The field guide could not load</h2>
+      <p>If you opened this file directly from your disk, browsers block the
+        data files. Serve the folder instead, for example with
+        <code>python3 -m http.server 8000</code>, then open
+        <code>http://localhost:8000/field-guide.html</code>.</p>
+    </section>
+
+    <div class="ethics-note">
+      <h2>A note on the relationship entries</h2>
+      <p>Patterns like gaslighting, isolation, and love bombing are described
+        here for recognition only. A single argument is not abuse, and this
+        guide is not a diagnosis. If a pattern here matches your life, please
+        talk to someone you trust or a local support service.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Spot the Trick is free and open source (MIT). Defensive education only:
+      spot manipulation, do not use it. <a href="index.html">Play the game</a> |
+      <a href="data/tactics.json">Tactics dataset (JSON)</a></p>
+  </footer>
+
+  <script type="module" src="js/guide.js"></script>
+</body>
+</html>
